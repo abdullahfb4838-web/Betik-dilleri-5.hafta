@@ -1,0 +1,37 @@
+for bina in kampus:
+    print(bina)
+    for kat in bina:
+        print(kat)
+     for sinif in kat:
+        print(sinif)
+         for masa in sinif:
+                print(masa)
+                for ogr in masa:
+                         print(ogr['isim'])
+
+sinif =[[{"ad": "eslem", "yaş": 21},
+        {"ad": "beyza", "yas": 21}],
+        [{"ad": "ebrar", "yas": 21} ,
+        {"ad": "emirhan", "yas": 23}]]
+
+
+Sınıf = [
+  [{
+    'isim': 'beyza',
+    'yaş' : 21,
+    'adr' : 'istanbul'},
+    {'isim': 'eslem',
+    'yaş' : 21,
+    'adr' : 'istanbul'}],
+ [{
+    'isim': 'emirhan',
+    'yaş' : 23,
+    'adr' : 'avcılar'},
+    {'isim': 'ebrar',
+    'yaş' : 20,
+    'adr' : 'sisli'}]
+
+
+import requests
+from bs4 import BeautifulSoup
+from milli import *
